@@ -153,11 +153,15 @@ export function CommunityHub({ language }: { language: Language }) {
           />
         </div>
         <Select
+          items={categories.map((item) => ({
+            value: item,
+            label: categoryLabel(item),
+          }))}
           value={category}
           onValueChange={(value) => value && setCategory(value)}
         >
           <SelectTrigger aria-label={t.category}>
-            <SelectValue>{categoryLabel(category)}</SelectValue>
+            <SelectValue />
           </SelectTrigger>
           <SelectContent>
             {categories.map((item) => (
@@ -168,11 +172,15 @@ export function CommunityHub({ language }: { language: Language }) {
           </SelectContent>
         </Select>
         <Select
+          items={difficulties.map((item) => ({
+            value: item,
+            label: difficultyLabel(item),
+          }))}
           value={level}
           onValueChange={(value) => value && setLevel(value)}
         >
           <SelectTrigger aria-label={t.difficultyFilter}>
-            <SelectValue>{difficultyLabel(level)}</SelectValue>
+            <SelectValue />
           </SelectTrigger>
           <SelectContent>
             {difficulties.map((item) => (

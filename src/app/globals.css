@@ -2256,6 +2256,9 @@ svg {
   .workspace-content[data-step="0"] {
     grid-template-columns: minmax(0, 1fr);
   }
+  .blueprint-image-stage {
+    aspect-ratio: 4 / 5;
+  }
   .workspace-sidecar {
     min-height: 0;
     padding: 15px;
@@ -2354,5 +2357,57 @@ svg {
 @media (prefers-reduced-motion: reduce) {
   .app-layout {
     transition: none;
+  }
+}
+@media (max-width: 720px) {
+  [data-slot="button"],
+  [role="combobox"],
+  .text-button {
+    min-height: 44px;
+  }
+  [data-slot="button"][aria-label] {
+    min-width: 44px;
+  }
+  .brand-lockup {
+    min-height: 44px;
+    align-items: center;
+  }
+  .hero-copy a {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+  }
+  .app-nav-link {
+    min-height: 48px;
+  }
+  .mobile-bottom-nav .app-nav-link {
+    min-height: 54px;
+  }
+  input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+  textarea,
+  select {
+    min-height: 44px;
+  }
+  input[type="file"]::file-selector-button {
+    min-height: 44px;
+    margin-right: 10px;
+    padding: 0 12px;
+  }
+  .material-row {
+    grid-template-columns: minmax(0, 1fr) 70px 44px;
+    gap: 8px;
+  }
+  .reorder-actions button,
+  .editable-row > button {
+    width: 44px;
+    height: 44px;
+  }
+  .choice-row {
+    gap: 8px;
+  }
+  .choice-row button {
+    min-height: 48px;
+    padding: 10px 8px;
+    font-size: 12px;
   }
 }

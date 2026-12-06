@@ -30,7 +30,7 @@ export async function DELETE(
     const [post] = await sql`
       DELETE FROM community_posts
       WHERE id = ${id} AND owner_session_id = ${session}
-      RETURNING image_url
+      RETURNING image_path
     `;
     if (!post)
       return NextResponse.json(
@@ -41,7 +41,7 @@ export async function DELETE(
         { status: 404 },
       );
     if (process.env.BLOB_READ_WRITE_TOKEN)
-      await del(post.image_url).catch(() => undefined);
+      await del(post.image_path).catch(() => undefined);
     return NextResponse.json({ success: true });
   } catch {
     return NextResponse.json(

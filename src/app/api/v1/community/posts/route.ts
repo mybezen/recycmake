@@ -30,11 +30,17 @@ function serviceUnavailable() {
       error: {
         code: "COMMUNITY_UNAVAILABLE",
         message:
-          "Community storage is temporarily unavailable. Check the Neon connection and database migration.",
+          "Community storage is temporarily unavailable. Please try again.",
       },
     },
     { status: 503 },
   );
+}
+
+function communityImageUrl(path: string) {
+  return /^community\/[0-9a-f-]+\.(?:jpg|png|webp)$/i.test(path)
+    ? `/api/v1/community/images?pathname=${encodeURIComponent(path)}`
+    : path;
 }
 
 async function isSupportedImage(file: File) {
@@ -63,7 +69,7 @@ export async function GET(request: Request) {
     const session = (await cookies()).get("rm_session")?.value ?? "";
     const sql = communitySql();
     const rows = await sql`
-      SELECT id, title, caption, category, difficulty, display_name, image_url,
+      SELECT id, title, caption, category, difficulty, display_name, image_path,
              created_at, owner_session_id = ${session} AS owner
       FROM community_posts
       WHERE (${q} = '' OR title ILIKE ${`%${q}%`} OR caption ILIKE ${`%${q}%`})
@@ -81,7 +87,7 @@ export async function GET(request: Request) {
         category: row.category,
         difficulty: row.difficulty,
         author: row.display_name,
-        imageUrl: row.image_url,
+        imageUrl: communityImageUrl(row.image_path),
         createdAt: row.created_at,
         owner: row.owner,
       })),
@@ -180,20 +186,25 @@ export async function POST(request: Request) {
       maxAge: 60 * 60 * 24 * 365,
     });
   }
-  let imageUrl: string | undefined;
+  let imagePath: string | undefined;
   try {
-    const blob = await put(`community/${crypto.randomUUID()}`, image, {
-      access: "public",
-      addRandomSuffix: true,
+    const extension =
+      image.type === "image/jpeg"
+        ? "jpg"
+        : image.type === "image/png"
+          ? "png"
+          : "webp";
+    imagePath = `community/${crypto.randomUUID()}.${extension}`;
+    await put(imagePath, image, {
+      access: "private",
       contentType: image.type,
       cacheControlMaxAge: 60 * 60 * 24 * 30,
     });
-    imageUrl = blob.url;
     const sql = communitySql();
     const [post] = await sql`
-      INSERT INTO community_posts (owner_session_id, display_name, title, caption, category, difficulty, image_url)
-      VALUES (${session}, ${input.data.displayName}, ${input.data.title}, ${input.data.caption}, ${input.data.category}, ${input.data.difficulty}, ${imageUrl})
-      RETURNING id, title, caption, category, difficulty, display_name, image_url, created_at
+      INSERT INTO community_posts (owner_session_id, display_name, title, caption, category, difficulty, image_path)
+      VALUES (${session}, ${input.data.displayName}, ${input.data.title}, ${input.data.caption}, ${input.data.category}, ${input.data.difficulty}, ${imagePath})
+      RETURNING id, title, caption, category, difficulty, display_name, image_path, created_at
     `;
     return NextResponse.json(
       {
@@ -205,7 +216,7 @@ export async function POST(request: Request) {
           category: post.category,
           difficulty: post.difficulty,
           author: post.display_name,
-          imageUrl: post.image_url,
+          imageUrl: communityImageUrl(post.image_path),
           createdAt: post.created_at,
           owner: true,
         },
@@ -213,7 +224,7 @@ export async function POST(request: Request) {
       { status: 201 },
     );
   } catch {
-    if (imageUrl) await del(imageUrl).catch(() => undefined);
+    if (imagePath) await del(imagePath).catch(() => undefined);
     return serviceUnavailable();
   }
 }
