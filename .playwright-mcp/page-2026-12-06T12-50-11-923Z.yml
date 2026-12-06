@@ -1,0 +1,77 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e2]:
+    - banner [ref=f3e3]:
+      - link "RE:MAKE recycle mark RE:MAKE AI" [ref=f3e4] [cursor=pointer]:
+        - /url: /
+        - img "RE:MAKE recycle mark" [ref=f3e6]
+        - generic [ref=f3e8]: RE:MAKE AI
+      - generic [ref=f3e9]:
+        - combobox "Bahasa" [ref=f3e10]:
+          - generic [ref=f3e11]: id
+          - img [aria-hidden]: ▼
+        - textbox [aria-hidden] [ref=f3e12]: id
+    - generic [ref=f3e13]:
+      - main [ref=f3e14]:
+        - generic [ref=f3e16]:
+          - generic [ref=f3e18]:
+            - paragraph [ref=f3e19]: RE:MAKE AI / COMMUNITY
+            - heading "Karya komunitas" [level=1] [ref=f3e20]
+            - paragraph [ref=f3e21]: Inspirasi dari barang yang diberi fungsi baru.
+          - generic [ref=f3e22]:
+            - textbox "Cari karya" [ref=f3e27]
+            - combobox "Kategori" [ref=f3e28]:
+              - generic [ref=f3e29]: Semua
+              - img [aria-hidden]: ▼
+            - textbox [aria-hidden] [ref=f3e30]: Semua
+            - combobox "Kesulitan" [ref=f3e31]:
+              - generic [ref=f3e32]: Semua
+              - img [aria-hidden]: ▼
+            - textbox [aria-hidden] [ref=f3e33]: Semua
+          - generic [ref=f3e34]:
+            - generic [ref=f3e35]:
+              - generic [aria-hidden] [ref=f3e36]: "01"
+              - generic [ref=f3e37]:
+                - generic [ref=f3e38]: Dekorasi
+                - heading "Planter balkon dari botol" [level=2] [ref=f3e40]
+                - paragraph [ref=f3e41]: Botol minum bekas jadi taman kecil untuk tanaman bumbu.
+                - generic [ref=f3e42]:
+                  - generic [ref=f3e43]: Rani
+                  - generic [ref=f3e44]: Mudah
+            - generic [ref=f3e45]:
+              - generic [aria-hidden] [ref=f3e46]: "02"
+              - generic [ref=f3e47]:
+                - generic [ref=f3e48]: Penyimpanan
+                - heading "Organizer meja kardus" [level=2] [ref=f3e50]
+                - paragraph [ref=f3e51]: Sisa kardus kemasan dibentuk jadi tempat alat tulis.
+                - generic [ref=f3e52]:
+                  - generic [ref=f3e53]: Dimas
+                  - generic [ref=f3e54]: Mudah
+            - generic [ref=f3e55]:
+              - generic [aria-hidden] [ref=f3e56]: "03"
+              - generic [ref=f3e57]:
+                - generic [ref=f3e58]: Aksesori
+                - heading "Tas belanja kain perca" [level=2] [ref=f3e60]
+                - paragraph [ref=f3e61]: Kain lama yang tak terpakai jadi tas pakai ulang.
+                - generic [ref=f3e62]:
+                  - generic [ref=f3e63]: Sinta
+                  - generic [ref=f3e64]: Sedang
+      - navigation "Main navigation" [ref=f3e65]:
+        - link "AI Workspace" [ref=f3e66] [cursor=pointer]:
+          - /url: /workspace
+        - link "Proyek Saya" [ref=f3e71] [cursor=pointer]:
+          - /url: /projects
+        - link "Komunitas" [ref=f3e76] [cursor=pointer]:
+          - /url: /community
+  - region "Notifications alt+T"
+  - generic [ref=f3e87]:
+    - generic [ref=f3e88]: Drag to move the badge to another corner. To move it with a keyboard, open Preferences and choose Position.
+    - generic [ref=f3e90]:
+      - button "Open Next.js Dev Tools" [ref=f3e91]
+      - status [ref=f3e95]:
+        - generic [ref=f3e98]:
+          - text: Compiling
+          - generic [ref=f3e99]:
+            - generic [ref=f3e100]: .
+            - generic [ref=f3e101]: .
+            - generic [ref=f3e102]: .
+  - alert [ref=f3e103]

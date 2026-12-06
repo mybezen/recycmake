@@ -1,0 +1,304 @@
+[     260ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[     734ms] [LOG] [Fast Refresh] done in 574ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[    1190ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:1
+[    1432ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[    1482ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[    1871ms] ReferenceError: Recycle is not defined
+    at LandingPage[exampleIdeas.map()] (http://localhost:3000/_next/static/chunks/src_components_1p9kk0z4n1o93._.js:904:281)
+    at Array.map (<anonymous>)
+    at LandingPage (http://localhost:3000/_next/static/chunks/src_components_1p9kk0z4n1o93._.js:858:152)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:15066:24)
+    at renderWithHooks (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:4450:24)
+    at updateFunctionComponent (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:5940:21)
+    at beginWork (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:6566:24)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:776:74)
+    at performUnitOfWork (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9459:97)
+    at workLoopSync (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9353:40)
+    at renderRootSync (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9337:13)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9000:47)
+    at performWorkOnRootViaSchedulerTask (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:10174:9)
+    at MessagePort.performWorkUntilDeadline (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_0b8pxyeiy7d15._.js:1842:64)
+[    2142ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[    2306ms] [ERROR] Error: Route "/": Could not validate `instant` because an error prevented the target segment from rendering.
+    at LandingRoute (about://React/Server/D:%5Camris%5Cproject%5Crecymake%5C.next%5Cdev%5Cserver%5Cchunks%5Cssr%5Csrc_components_0vsu2ubnd2n92._.js?7:859:264)
+    at Home (about://React/Server/D:%5Camris%5Cproject%5Crecymake%5C.next%5Cdev%5Cserver%5Cchunks%5Cssr%5C%5Broot-of-the-server%5D__204dh8nsrx4-e._.js?8:27:263)
+    at resolveErrorDev (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js:2046:105)
+    at getOutlinedModel (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js:1583:28)
+    at parseModelString (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js:1703:50)
+    at reviveModel (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js:2656:66)
+    at reviveModel (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js:2659:61)
+    at reviveModel (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js:2738:112)
+    at parseModel (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js:2651:16)
+    at initializeModelChunk (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js:1152:25)
+    at resolveModelChunk (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js:1050:43)
+    at processFullStringRow (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js:2607:371)
+    at processFullBinaryRow (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js:2529:9)
+    at processBinaryChunk (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js:2636:221)
+    at progress (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js:2823:13) @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:982
+[    2541ms] [LOG] [Fast Refresh] done in 501ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[   31818ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[   97175ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[   97198ms] [LOG] [Fast Refresh] done in 65454ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[   97426ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[   97800ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[   97916ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  139634ms] [WARNING] WebGL: INVALID_VALUE: texImage2D: width or height out of range @ http://localhost:3000/_next/static/chunks/node_modules_three_build_three_module_03rsyo66totzs.js:6975
+[  139799ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  139800ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  139804ms] [WARNING] WebGL: INVALID_VALUE: texImage2D: width or height out of range @ http://localhost:3000/_next/static/chunks/node_modules_three_build_three_module_03rsyo66totzs.js:6975
+[  140271ms] [WARNING] WebGL: INVALID_VALUE: texImage2D: width or height out of range @ http://localhost:3000/_next/static/chunks/node_modules_three_build_three_module_03rsyo66totzs.js:6975
+[  140312ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  140312ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorage: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  140312ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140312ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140312ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140312ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  140313ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glDrawElements: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140313ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140313ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  140327ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  140327ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  140328ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  140328ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorage: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  140328ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140328ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140328ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140328ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  140328ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glDrawElements: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140328ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140328ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  140328ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  140328ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  140328ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  140328ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorage: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  140328ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140328ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140328ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140328ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  140328ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glDrawElements: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140328ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140329ms] [WARNING] WebGL: INVALID_VALUE: texImage2D: width or height out of range @ http://localhost:3000/_next/static/chunks/node_modules_three_build_three_module_03rsyo66totzs.js:6975
+[  140340ms] [WARNING] WebGL: INVALID_VALUE: texImage2D: width or height out of range @ http://localhost:3000/_next/static/chunks/node_modules_three_build_three_module_03rsyo66totzs.js:6975
+[  140382ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  140390ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  140397ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  140401ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  140402ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  140403ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorage: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  140403ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140403ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140403ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140403ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  140403ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glDrawElements: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140403ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140403ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  140411ms] [WARNING] WebGL: INVALID_VALUE: texImage2D: width or height out of range @ http://localhost:3000/_next/static/chunks/node_modules_three_build_three_module_03rsyo66totzs.js:6975
+[  140719ms] [WARNING] WebGL: INVALID_VALUE: texImage2D: width or height out of range @ http://localhost:3000/_next/static/chunks/node_modules_three_build_three_module_03rsyo66totzs.js:6975
+[  140757ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  140757ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  140757ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  140757ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorage: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  140757ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140757ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140757ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140757ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  140758ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glDrawElements: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140758ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140758ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  140759ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  140759ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  140759ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  140759ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorage: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  140759ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140759ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140759ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140759ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  140759ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glDrawElements: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140759ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140759ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  140759ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  140759ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  140759ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  140759ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorage: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  140759ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140759ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140759ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140760ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  140760ms] [WARNING] WebGL: INVALID_VALUE: texImage2D: width or height out of range @ http://localhost:3000/_next/static/chunks/node_modules_three_build_three_module_03rsyo66totzs.js:6975
+[  140793ms] [WARNING] WebGL: INVALID_VALUE: texImage2D: width or height out of range @ http://localhost:3000/_next/static/chunks/node_modules_three_build_three_module_03rsyo66totzs.js:6975
+[  140858ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glDrawElements: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140858ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140858ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  140861ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  140861ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  140861ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  140861ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorage: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  140861ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140861ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140861ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140862ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  140862ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glDrawElements: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140862ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140868ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  140868ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  140870ms] [WARNING] WebGL: INVALID_VALUE: texImage2D: width or height out of range @ http://localhost:3000/_next/static/chunks/node_modules_three_build_three_module_03rsyo66totzs.js:6975
+[  140903ms] [WARNING] WebGL: INVALID_VALUE: texImage2D: width or height out of range @ http://localhost:3000/_next/static/chunks/node_modules_three_build_three_module_03rsyo66totzs.js:6975
+[  140948ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  140948ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  140948ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorage: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  140948ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140948ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140956ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140957ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  140966ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glDrawElements: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140966ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  140967ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  141019ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  141020ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  141020ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  141020ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorage: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  141020ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141020ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141020ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141020ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  141020ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glDrawElements: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141020ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141020ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  141021ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  141021ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  141021ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  141021ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorage: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  141021ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141021ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141021ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141021ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  141025ms] [WARNING] WebGL: INVALID_VALUE: texImage2D: width or height out of range @ http://localhost:3000/_next/static/chunks/node_modules_three_build_three_module_03rsyo66totzs.js:6975
+[  141199ms] [WARNING] WebGL: INVALID_VALUE: texImage2D: width or height out of range @ http://localhost:3000/_next/static/chunks/node_modules_three_build_three_module_03rsyo66totzs.js:6975
+[  141299ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glDrawElements: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141299ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141299ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  141302ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  141302ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  141302ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  141302ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorage: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  141302ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141302ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141302ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141302ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  141302ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glDrawElements: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141302ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141302ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  141304ms] [WARNING] WebGL: INVALID_VALUE: texImage2D: width or height out of range @ http://localhost:3000/_next/static/chunks/node_modules_three_build_three_module_03rsyo66totzs.js:6975
+[  141519ms] [WARNING] WebGL: INVALID_VALUE: texImage2D: width or height out of range @ http://localhost:3000/_next/static/chunks/node_modules_three_build_three_module_03rsyo66totzs.js:6975
+[  141607ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  141608ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  141608ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  141609ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorage: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  141609ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141609ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141609ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141609ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  141609ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glDrawElements: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141609ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141609ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  141609ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  141609ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  141609ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  141609ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorage: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  141609ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141609ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141610ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141610ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  141610ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glDrawElements: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141610ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141610ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  141612ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  141612ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  141612ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  141612ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorage: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  141612ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141612ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141612ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141612ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  141916ms] [WARNING] WebGL: INVALID_VALUE: texImage2D: width or height out of range @ http://localhost:3000/_next/static/chunks/node_modules_three_build_three_module_03rsyo66totzs.js:6975
+[  141942ms] [WARNING] WebGL: INVALID_VALUE: texImage2D: width or height out of range @ http://localhost:3000/_next/static/chunks/node_modules_three_build_three_module_03rsyo66totzs.js:6975
+[  141974ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glDrawElements: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141974ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141974ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  141976ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  141976ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  141976ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  141976ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorage: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  141976ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141976ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141976ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141976ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  141976ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glDrawElements: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141976ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141976ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  141976ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  141976ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  141976ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  141976ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorage: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  141976ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141976ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141976ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141976ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  141976ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glDrawElements: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141976ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  141976ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  141984ms] [WARNING] WebGL: INVALID_VALUE: texImage2D: width or height out of range @ http://localhost:3000/_next/static/chunks/node_modules_three_build_three_module_03rsyo66totzs.js:6975
+[  142017ms] [WARNING] WebGL: INVALID_VALUE: texImage2D: width or height out of range @ http://localhost:3000/_next/static/chunks/node_modules_three_build_three_module_03rsyo66totzs.js:6975
+[  142062ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  142062ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  142062ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  142062ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorage: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  142062ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  142062ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  142063ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  142063ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  142063ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glDrawElements: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  142063ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  142063ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  142063ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  142064ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  142064ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  142064ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorage: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  142064ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  142064ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  142064ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  142064ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  142080ms] [WARNING] WebGL: INVALID_VALUE: texImage2D: width or height out of range @ http://localhost:3000/_next/static/chunks/node_modules_three_build_three_module_03rsyo66totzs.js:6975
+[  142290ms] [WARNING] WebGL: INVALID_VALUE: texImage2D: width or height out of range @ http://localhost:3000/_next/static/chunks/node_modules_three_build_three_module_03rsyo66totzs.js:6975
+[  142372ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glDrawElements: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  142372ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  142372ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  142383ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  142383ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  142383ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  142383ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorage: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  142384ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  142384ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  142384ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  142384ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  142384ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glDrawElements: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  142384ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  142384ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  142384ms] [WARNING] WebGL: INVALID_VALUE: texImage2D: width or height out of range @ http://localhost:3000/_next/static/chunks/node_modules_three_build_three_module_03rsyo66totzs.js:6975
+[  142488ms] [WARNING] WebGL: INVALID_VALUE: texImage2D: width or height out of range @ http://localhost:3000/_next/static/chunks/node_modules_three_build_three_module_03rsyo66totzs.js:6975
+[  142544ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  142544ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  142544ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  142544ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorage: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  142545ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  142546ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glClear: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  142546ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  142546ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  142546ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glDrawElements: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  142546ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_FRAMEBUFFER_OPERATION: glBlitFramebuffer: Framebuffer is incomplete: Attachment has zero size. @ http://localhost:3000/:1
+[  142546ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_OPERATION: glGenerateMipmap: Texture format does not support mipmap generation. @ http://localhost:3000/:1
+[  142554ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  142555ms] [WARNING] [.WebGL-0x466403be6600] GL_INVALID_VALUE: glRenderbufferStorageMultisample: Desired resource size is greater than max renderbuffer size. @ http://localhost:3000/:1
+[  142555ms] [WARNING] WebGL: too many errors, no more errors will be reported to the console for this context. @ http://localhost:3000/:1
+[  144646ms] [LOG] [Fast Refresh] done in 1834ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715
+[  194283ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1pux2tz4e9ns4._.js:715

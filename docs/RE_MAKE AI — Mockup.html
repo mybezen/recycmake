@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RE:MAKE AI — Mockup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#152B25;--green:#386B50;--mint:#B7E4C7;--cream:#F4F1E8;--bg:#F4F1E8;--surface:#FFFFFF;--text:#152B25;--muted:#55695F;--primary:#386B50;--on-primary:#FFFFFF;--soft:#B7E4C7;--line:rgba(21,43,37,.16);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E1B17;--surface:#152B25;--text:#F4F1E8;--muted:#A9BDB4;--primary:#B7E4C7;--on-primary:#152B25;--soft:#244A3D;--line:rgba(244,241,232,.18)}}
+:root[data-theme="dark"]{--bg:#0E1B17;--surface:#152B25;--text:#F4F1E8;--muted:#A9BDB4;--primary:#B7E4C7;--on-primary:#152B25;--soft:#244A3D;--line:rgba(244,241,232,.18)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:Montserrat,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.55}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:30}
+button,input,textarea,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:10px 16px}
+.bar b{font-weight:700;margin-right:auto}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;max-width:100%;overflow-x:auto}
+.seg button{border:0;background:transparent;padding:6px 12px;font-weight:500;cursor:pointer;white-space:nowrap}
+.seg button.on{background:var(--primary);color:var(--on-primary)}
+.stage{padding:16px;display:flex;justify-content:center}
+.device{width:100%;max-width:1100px;background:var(--bg);border:1px solid var(--line);border-radius:16px;overflow:hidden;position:relative}
+.device.mobile{max-width:390px}
+.app{display:flex;min-height:660px}
+.side{width:216px;flex:none;border-right:1px solid var(--line);background:var(--surface);padding:18px 14px;display:flex;flex-direction:column;gap:6px}
+.logo{font-weight:700;font-size:16px;margin:0 6px 14px}
+.nav{display:flex;align-items:center;gap:10px;border:0;background:transparent;border-radius:10px;padding:10px;text-align:left;cursor:pointer;font-weight:500}
+.nav.on{background:var(--soft)}
+.nav svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.view{flex:1;min-width:0;padding:24px}
+.mobile .side,.land .side,.fnav{display:none}
+.mobile .view{padding:16px 16px 92px}
+.mobile .fnav.show{display:flex}
+.fnav{position:sticky;bottom:12px;margin:-68px 16px 12px;z-index:10;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px;justify-content:space-around;gap:4px}
+.fnav .nav{flex-direction:column;gap:2px;font-size:11px;padding:6px 14px;border-radius:999px;align-items:center;text-align:center}
+h1{font-size:clamp(26px,5vw,40px);line-height:1.15;margin:0 0 10px}
+h2{font-size:20px;margin:0 0 14px}
+h3{font-size:16px;margin:24px 0 12px}
+p{margin:0 0 10px}
+.m{color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card p:last-child{margin-bottom:0}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.mobile .grid{grid-template-columns:1fr}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}
+.btn{background:var(--primary);color:var(--on-primary);border:0;border-radius:10px;padding:10px 16px;font-weight:600;cursor:pointer}
+.btn.o{background:transparent;color:var(--text);border:1px solid var(--line)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.chip{border:1px solid var(--line);background:transparent;border-radius:999px;padding:5px 13px;cursor:pointer;font-weight:500}
+.chip.on{background:var(--soft);border-color:var(--primary);color:var(--forest)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .chip.on{color:var(--text)}}
+:root[data-theme="dark"] .chip.on{color:var(--text)}
+.badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:600;background:var(--soft);color:var(--forest)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .badge{color:var(--text)}}
+:root[data-theme="dark"] .badge{color:var(--text)}
+.hero{background:var(--soft);border-radius:14px;padding:32px 24px;margin-bottom:8px}
+.hero p{max-width:46ch;font-size:16px}
+.hero .btn{margin-top:8px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hero{color:var(--text)}}
+.ph{height:104px;border-radius:10px;background:var(--soft);display:grid;place-items:center;font-size:34px;margin-bottom:12px}
+.steps{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px}
+.drop{border:2px dashed var(--primary);border-radius:12px;padding:30px 16px;text-align:center;background:var(--surface)}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
+.slot{aspect-ratio:1;border:1px solid var(--line);border-radius:10px;display:grid;place-items:center;font-size:26px;color:var(--muted);background:var(--surface)}
+.slot.f{background:var(--soft)}
+.item{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:0}
+.item .g{flex:1;min-width:120px}
+.drag{display:flex;align-items:center;gap:10px;padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:var(--surface);margin-bottom:6px;cursor:grab}
+.drag::before{content:"⠿";color:var(--muted)}
+.drag.dn{opacity:.5}
+.cols{display:grid;gap:16px;grid-template-columns:1fr 1fr}
+.mobile .cols{grid-template-columns:1fr}
+.bar2{height:8px;background:var(--soft);border-radius:99px;overflow:hidden;margin:8px 0}
+.bar2 i{display:block;height:100%;background:var(--primary)}
+input[type=text],textarea,select{width:100%;border:1px solid var(--line);border-radius:10px;padding:9px 12px;background:var(--surface)}
+input[type=range]{width:100%;accent-color:var(--primary)}
+label.c{display:flex;gap:10px;align-items:center;padding:6px 0}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--forest);color:var(--cream);padding:10px 18px;border-radius:10px;z-index:40;font-weight:500;max-width:90vw}
+.fl{margin:6px 0 4px;font-weight:600}
+@media (max-width:700px){.stage{padding:8px}}
+@media (prefers-reduced-motion:no-preference){.view>*{animation:in .2s ease-out}@keyframes in{from{opacity:0}to{opacity:1}}}
+</style>
+</head>
+<body>
+<div class="bar">
+  <b>RE:MAKE AI · Mockup</b>
+  <div class="seg" id="sc"></div>
+  <div class="seg" id="dv"></div>
+  <div class="seg" id="lg"></div>
+</div>
+<main class="stage"><div class="device desktop" id="dev"><div class="app" id="app"><aside class="side" id="side"></aside><section class="view" id="view"></section></div><nav class="fnav" id="fnav"></nav></div></main>
+<script>
+const T={
+sc_landing:["Landing","Landing"],sc_workspace:["Workspace","Workspace"],sc_blueprint:["Blueprint","Blueprint"],sc_proyek:["Proyek Saya","My Projects"],sc_komunitas:["Komunitas","Community"],
+dsk:["Desktop","Desktop"],mob:["Mobile","Mobile"],
+n_workspace:["AI Workspace","AI Workspace"],n_proyek:["Proyek Saya","My Projects"],n_komunitas:["Komunitas","Community"],
+h1:["Waste less. Create more.","Waste less. Create more."],h2:["Unggah foto barang bekasmu, lalu temukan apa yang bisa dibuat darinya.","Upload a photo of what you have and discover what you can create."],start:["Mulai sekarang","Get started"],
+ex:["Contoh hasil upcycling","Upcycling examples"],feat:["Fitur utama","Key features"],
+f1:["Scanner material","Material scanner"],f1d:["Kenali material dari foto, lalu koreksi hasilnya.","Recognize materials from photos, then correct the result."],
+f2:["Ide produk","Product ideas"],f2d:["3 sampai 5 ide sesuai budget dan kemampuanmu.","3 to 5 ideas matched to your budget and skill."],
+f3:["Blueprint","Blueprint"],f3d:["Bahan, alat, langkah, dan biaya yang bisa kamu edit.","Materials, tools, steps, and costs you can edit."],
+f4:["Pelacak proyek","Project tracker"],f4d:["Centang langkah dan simpan catatanmu.","Tick off steps and keep your notes."],
+s1:["Unggah","Upload"],s2:["Hasil","Result"],s3:["Preferensi","Preferences"],s4:["Ide","Ideas"],
+drop:["Ketuk untuk memakai kamera atau galeri","Tap to use camera or gallery"],ph:["foto (maksimal 3)","photos (max 3)"],add:["Tambah foto","Add photo"],an:["Analisis dengan AI","Analyze with AI"],
+det:["Material terdeteksi","Detected materials"],conf:["keyakinan","confidence"],chk:["Perlu dicek","Needs checking"],rm:["Hapus","Remove"],nx:["Lanjutkan","Continue"],
+bud:["Budget","Budget"],goal:["Tujuan produk","Product goal"],dif:["Tingkat kesulitan","Difficulty"],exp:["Pengalaman","Experience"],gen:["Buat ide produk","Generate ideas"],
+cmb:["Kombinasi","Combination"],mnt:["mnt","min"],mk:["Buat blueprint","Create blueprint"],
+mat:["Material","Materials"],tl:["Alat","Tools"],stp:["Langkah","Steps"],sf:["Catatan keselamatan","Safety notes"],
+sft:["Gunakan pelindung saat memotong. Blueprint ini panduan awal, periksa sebelum dipakai.","Wear protection when cutting. This blueprint is a starting guide, please check it before use."],
+sv:["Simpan sebagai proyek","Save as project"],pdf:["Ekspor PDF","Export PDF"],eco:["Dampak lingkungan","Environmental impact"],
+ec1:["item dipakai ulang","items reused"],ec2:["kg CO₂e dihindari (perkiraan)","kg CO₂e avoided (estimate)"],
+dg:["Seret untuk mengurutkan","Drag to reorder"],est:["Estimasi, bukan harga pasar. Data ilustratif.","Estimate, not a market price. Illustrative data."],
+nt:["Catatan pribadi","Personal notes"],dn:["Tandai selesai","Mark as done"],sh:["Bagikan ke komunitas","Share to community"],pc:["selesai","complete"],dd:["Selesai","Done"],
+sr:["Cari karya","Search projects"],all:["Semua","All"],
+t_pdf:["PDF dibuat di server (demo)","PDF is generated on the server (demo)"],t_sv:["Proyek tersimpan","Project saved"],t_sh:["Dibagikan sebagai anonim","Shared anonymously"],t_ph:["Maksimal 3 foto","Maximum 3 photos"],
+none:["Belum ada karya yang cocok.","No matching projects yet."],
+ck:["Menghapus cookie berarti proyek tidak bisa dibuka lagi.","Clearing cookies means you can’t open your projects again."],
+ft:["Mockup referensi dengan data ilustratif.","Reference mockup with illustrative data."]};
+const LB={goals:[["Dekorasi","Penyimpanan","Furnitur ringan","Alat bantu"],["Decor","Storage","Light furniture","Tools"]],
+dl:[["Mudah","Sedang","Sulit"],["Easy","Medium","Hard"]],el:[["Pemula","Menengah","Mahir"],["Beginner","Intermediate","Advanced"]]};
+const IDEAS=[
+{e:"🪴",n:["Planter vertikal mini","Vertical mini planter"],d:["Planter gantung dari botol dan tali.","Hanging planter from bottles and rope."],df:0,t:45,c:15000,g:0,k:["botol + tali","bottle + rope"]},
+{e:"🗂️",n:["Organizer meja","Desk organizer"],d:["Kotak penyimpanan kardus berlapis kain.","Cardboard storage box wrapped in fabric."],df:0,t:60,c:20000,g:1,k:["kardus + kain","cardboard + fabric"]},
+{e:"👜",n:["Tas belanja perca","Patchwork tote"],d:["Tas dari potongan kain bekas.","Tote bag from fabric offcuts."],df:1,t:120,c:30000,g:2,k:["kain perca","fabric scraps"]}];
+const POSTS=[
+{e:"🪴",n:["Planter botol balkon","Balcony bottle planter"],u:"Rani",g:0,df:0},{e:"🗂️",n:["Rak kardus buku","Cardboard book shelf"],u:"Dimas",g:1,df:1},
+{e:"🪑",n:["Bangku dari palet","Pallet stool"],u:"Sinta",g:2,df:2},{e:"💡",n:["Lampu meja kaleng","Can desk lamp"],u:"Bagas",g:0,df:1},
+{e:"🥫",n:["Tempat pensil kaleng","Can pencil holder"],u:"Putri",g:1,df:0},{e:"🔧",n:["Gantungan alat kayu","Wooden tool rack"],u:"Eko",g:3,df:1}];
+const S={l:0,dev:innerWidth<700?"mobile":"desktop",sc:"landing",ws:0,ph:2,
+items:[["Botol plastik","Plastic bottle",5,92],["Kardus","Cardboard",2,85],["Kain perca","Fabric scraps",1,64]],
+gl:new Set([0]),df:0,ex:0,bud:25000,
+stp:[["Bersihkan botol","Clean the bottles"],["Tandai dan potong bukaan","Mark and cut the openings"],["Lubangi dan pasang tali","Punch holes and attach the rope"],["Isi media tanam, lalu gantung","Add soil, then hang it up"]],
+mats:[["Botol plastik × 5","Plastic bottle × 5"],["Tali × 1 m","Rope × 1 m"],["Media tanam","Potting soil"]],
+tools:[["Gunting","Scissors"],["Spidol","Marker"],["Penusuk","Awl"]],
+pg:[true,false,false,false],done:false,notes:"",q:"",cat:-1,dl:-1};
+const t=k=>T[k][S.l],lb=(k,i)=>LB[k][S.l][i],$=id=>document.getElementById(id);
+const IC={workspace:'<svg viewBox="0 0 24 24"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><circle cx="12" cy="12" r="3"/></svg>',
+proyek:'<svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg>',
+komunitas:'<svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg>'};
+const money=n=>"Rp"+n.toLocaleString("id-ID");
+const seg=(id,arr,cur,act)=>{$(id).innerHTML=arr.map(([v,l])=>`<button class="${v===cur?"on":""}" data-a="${act}" data-v="${v}">${l}</button>`).join("")};
+const chips=(arr,isOn,act)=>arr.map((l,i)=>`<button class="chip ${isOn(i)?"on":""}" data-a="${act}" data-i="${i}">${l}</button>`).join(" ");
+function toast(k){const e=document.createElement("div");e.className="toast";e.setAttribute("role","status");e.textContent=t(k);document.body.appendChild(e);setTimeout(()=>e.remove(),2200)}
+
+const landing=()=>`<div class="hero"><span class="badge">RE:MAKE AI</span><h1>${t("h1")}</h1><p>${t("h2")}</p><button class="btn" data-a="go" data-v="workspace">${t("start")}</button></div>
+<h3>${t("ex")}</h3><div class="grid">${IDEAS.map(i=>`<div class="card"><div class="ph">${i.e}</div><b>${i.n[S.l]}</b><p class="m">${i.d[S.l]}</p></div>`).join("")}</div>
+<h3>${t("feat")}</h3><div class="grid">${["f1","f2","f3","f4"].map(k=>`<div class="card"><b>${t(k)}</b><p class="m">${t(k+"d")}</p></div>`).join("")}</div>
+<p class="m" style="margin-top:20px">${t("ft")}</p>`;
+
+function workspace(){
+const st=["s1","s2","s3","s4"].map((k,i)=>`<button class="chip ${S.ws===i?"on":""}" data-a="ws" data-i="${i}">${i+1}. ${t(k)}</button>`).join("");
+let b="";
+if(S.ws===0)b=`<div class="drop">${t("drop")}</div><div class="slots">${[0,1,2].map(i=>`<div class="slot ${i<S.ph?"f":""}">${i<S.ph?"🖼️":"+"}</div>`).join("")}</div><p class="m">${S.ph}/3 ${t("ph")}</p><div class="row"><button class="btn o" data-a="add">${t("add")}</button><button class="btn" data-a="ws" data-i="1">${t("an")}</button></div>`;
+if(S.ws===1)b=`<h2>${t("det")}</h2><div class="card">${S.items.map((x,i)=>`<div class="item"><span class="g"><b>${x[S.l]}</b> × ${x[2]}</span><span class="badge">${x[3]}% ${t("conf")}</span>${x[3]<70?`<span class="m">${t("chk")}</span>`:""}<button class="chip" data-a="rmi" data-i="${i}">${t("rm")}</button></div>`).join("")}</div><div class="row"><button class="btn" data-a="ws" data-i="2">${t("nx")}</button></div>`;
+if(S.ws===2)b=`<div class="card"><p class="fl">${t("bud")}: ${money(S.bud)}</p><input type="range" min="0" max="100000" step="5000" value="${S.bud}" data-a="bud" aria-label="${t("bud")}">
+<p class="fl">${t("goal")}</p><div class="row" style="margin-top:0">${chips(LB.goals[S.l],i=>S.gl.has(i),"gl")}</div>
+<p class="fl" style="margin-top:14px">${t("dif")}</p><div class="row" style="margin-top:0">${chips(LB.dl[S.l],i=>S.df===i,"df")}</div>
+<p class="fl" style="margin-top:14px">${t("exp")}</p><div class="row" style="margin-top:0">${chips(LB.el[S.l],i=>S.ex===i,"ex")}</div></div>
+<div class="row"><button class="btn" data-a="ws" data-i="3">${t("gen")}</button></div>`;
+if(S.ws===3)b=`<div class="grid">${IDEAS.map((i,n)=>`<div class="card"><div class="ph">${i.e}</div><b>${i.n[S.l]}</b><p class="m">${i.d[S.l]}</p><p><span class="badge">${lb("dl",i.df)}</span> <span class="badge">${i.t} ${t("mnt")}</span> <span class="badge">≈ ${money(i.c)}</span></p><p class="m">${t("cmb")}: ${i.k[S.l]}</p><button class="btn" data-a="go" data-v="blueprint">${t("mk")}</button></div>`).join("")}</div>`;
+return `<h2>${t("n_workspace")}</h2><div class="steps">${st}</div>${b}`}
+
+const dl=(l,arr)=>arr.map((x,i)=>`<div class="drag" draggable="true" data-l="${l}" data-i="${i}">${x[S.l]}</div>`).join("");
+const blueprint=()=>`<h2>${IDEAS[0].n[S.l]}</h2><p><span class="badge">${lb("dl",0)}</span> <span class="badge">45 ${t("mnt")}</span> <span class="badge">≈ ${money(15000)}</span></p><p class="m">${t("est")}</p>
+<div class="card" style="margin:14px 0"><b>${t("eco")}</b><p style="margin-top:6px"><b style="font-size:22px">5</b> ${t("ec1")} · <b style="font-size:22px">0,4</b> ${t("ec2")}</p></div>
+<p class="m">${t("dg")}</p>
+<div class="cols"><div><h3 style="margin-top:0">${t("mat")}</h3>${dl("mats",S.mats)}<h3>${t("tl")}</h3>${dl("tools",S.tools)}</div><div><h3 style="margin-top:0">${t("stp")}</h3>${dl("stp",S.stp)}</div></div>
+<div class="card" style="margin-top:14px"><b>${t("sf")}</b><p class="m" style="margin-top:4px">${t("sft")}</p></div>
+<div class="row"><button class="btn" data-a="save">${t("sv")}</button><button class="btn o" data-a="pdf">${t("pdf")}</button></div>`;
+
+function proyek(){
+const n=S.pg.filter(Boolean).length,p=Math.round(n/S.pg.length*100);
+return `<h2>${t("n_proyek")}</h2><div class="card"><div class="row" style="margin-top:0"><b style="flex:1">${IDEAS[0].n[S.l]}</b>${S.done?`<span class="badge">${t("dd")}</span>`:""}</div>
+<div class="bar2"><i style="width:${p}%"></i></div><p class="m">${p}% ${t("pc")}</p>
+${S.stp.map((x,i)=>`<label class="c"><input type="checkbox" data-a="pg" data-i="${i}" ${S.pg[i]?"checked":""}> ${x[S.l]}</label>`).join("")}
+<p class="fl" style="margin-top:12px">${t("nt")}</p><textarea rows="3" data-a="nt">${S.notes}</textarea>
+<div class="row"><button class="btn" data-a="done" ${S.done?"disabled":""}>${t("dn")}</button>${S.done?`<button class="btn o" data-a="share">${t("sh")}</button>`:""}</div></div>
+<p class="m" style="margin-top:12px">${t("ck")}</p>`}
+
+function komunitas(){
+const f=POSTS.filter(p=>p.n[S.l].toLowerCase().includes(S.q.toLowerCase())&&(S.cat<0||p.g===S.cat)&&(S.dl<0||p.df===S.dl));
+return `<h2>${t("n_komunitas")}</h2><input type="text" id="q" placeholder="${t("sr")}" value="${S.q}" data-a="q" aria-label="${t("sr")}">
+<div class="row"><button class="chip ${S.cat<0?"on":""}" data-a="cat" data-i="-1">${t("all")}</button>${chips(LB.goals[S.l],i=>S.cat===i,"cat")}</div>
+<div class="row" style="margin-top:8px"><button class="chip ${S.dl<0?"on":""}" data-a="dfl" data-i="-1">${t("all")}</button>${chips(LB.dl[S.l],i=>S.dl===i,"dfl")}</div>
+<div class="grid" style="margin-top:14px">${f.map(p=>`<div class="card"><div class="ph">${p.e}</div><b>${p.n[S.l]}</b><p class="m">${p.u} · ${lb("dl",p.df)}</p></div>`).join("")||`<p class="m">${t("none")}</p>`}</div>`}
+
+const V={landing,workspace,blueprint,proyek,komunitas};
+function render(keep){
+document.documentElement.lang=S.l?"en":"id";
+seg("sc",["landing","workspace","blueprint","proyek","komunitas"].map(k=>[k,t("sc_"+k)]),S.sc,"go");
+seg("dv",[["desktop",t("dsk")],["mobile",t("mob")]],S.dev,"dev");
+seg("lg",[["0","ID"],["1","EN"]],String(S.l),"lg");
+const dev=$("dev"),land=S.sc==="landing";
+dev.className="device "+S.dev+(land?" land":"");
+const nav=["workspace","proyek","komunitas"],act=S.sc==="blueprint"?"workspace":S.sc;
+const nb=k=>`<button class="nav ${act===k?"on":""}" data-a="go" data-v="${k}">${IC[k]}<span>${t("n_"+k)}</span></button>`;
+$("side").innerHTML=`<div class="logo">RE:MAKE AI</div>`+nav.map(nb).join("");
+$("fnav").innerHTML=nav.map(nb).join("");
+$("fnav").classList.toggle("show",!land);
+if(!keep)$("view").innerHTML=V[S.sc]();
+}
+document.addEventListener("click",e=>{
+const b=e.target.closest("[data-a]");if(!b)return;const a=b.dataset.a,v=b.dataset.v,i=+b.dataset.i;
+if(["bud","pg","nt","q"].includes(a))return;
+if(a==="go"){S.sc=v;if(v==="workspace"&&b.closest(".hero"))S.ws=0}
+else if(a==="dev")S.dev=v;else if(a==="lg")S.l=+v;
+else if(a==="ws")S.ws=i;
+else if(a==="add"){if(S.ph<3)S.ph++;else toast("t_ph")}
+else if(a==="rmi")S.items.splice(i,1);
+else if(a==="gl")S.gl.has(i)?S.gl.delete(i):S.gl.add(i);
+else if(a==="df")S.df=i;else if(a==="ex")S.ex=i;
+else if(a==="cat")S.cat=i;else if(a==="dfl")S.dl=i;
+else if(a==="save"){S.sc="proyek";toast("t_sv")}
+else if(a==="pdf")toast("t_pdf");
+else if(a==="done")S.done=true;
+else if(a==="share"){S.sc="komunitas";toast("t_sh")}
+render();window.scrollTo({top:0});
+});
+document.addEventListener("input",e=>{
+const a=e.target.dataset.a;
+if(a==="bud"){S.bud=+e.target.value;e.target.previousElementSibling.textContent=t("bud")+": "+money(S.bud)}
+else if(a==="nt")S.notes=e.target.value;
+else if(a==="q"){S.q=e.target.value;const p=e.target.selectionStart;render();const q=$("q");q.focus();q.setSelectionRange(p,p)}
+});
+document.addEventListener("change",e=>{if(e.target.dataset.a==="pg"){S.pg[+e.target.dataset.i]=e.target.checked;render()}});
+let D=null;
+document.addEventListener("dragstart",e=>{const x=e.target.closest("[data-l]");if(x){D={l:x.dataset.l,i:+x.dataset.i};x.classList.add("dn")}});
+document.addEventListener("dragover",e=>{if(D&&e.target.closest("[data-l]"))e.preventDefault()});
+document.addEventListener("drop",e=>{const x=e.target.closest("[data-l]");if(D&&x&&x.dataset.l===D.l){e.preventDefault();const a=S[D.l],[m]=a.splice(D.i,1);a.splice(+x.dataset.i,0,m);D=null;render()}});
+document.addEventListener("dragend",()=>{D=null;document.querySelectorAll(".dn").forEach(x=>x.classList.remove("dn"))});
+render();
+</script>
+</body>
+</html>

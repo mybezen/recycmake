@@ -1,0 +1,80 @@
+- generic [active] [ref=f4e1]:
+  - generic [ref=f4e2]:
+    - banner [ref=f4e3]:
+      - link "RE:MAKE recycle mark RE:MAKE AI" [ref=f4e4] [cursor=pointer]:
+        - /url: /
+        - img "RE:MAKE recycle mark" [ref=f4e6]
+        - generic [ref=f4e7]: RE:MAKE AI
+      - generic [ref=f4e8]:
+        - combobox "Bahasa" [ref=f4e9]:
+          - generic [ref=f4e10]: id
+          - img [aria-hidden]: ▼
+        - textbox [aria-hidden] [ref=f4e11]: id
+    - generic [ref=f4e12]:
+      - complementary [ref=f4e13]:
+        - generic [ref=f4e14]:
+          - generic [ref=f4e15]: YOUR WORKSHOP
+          - button "Ciutkan sidebar" [expanded] [ref=f4e16]
+        - link "AI Workspace" [ref=f4e17] [cursor=pointer]:
+          - /url: /workspace
+        - link "Proyek Saya" [ref=f4e22] [cursor=pointer]:
+          - /url: /projects
+        - link "Komunitas" [ref=f4e27] [cursor=pointer]:
+          - /url: /community
+        - paragraph [ref=f4e40]: Setiap material punya kemungkinan baru.
+      - main [ref=f4e41]:
+        - generic [ref=f4e43]:
+          - generic [ref=f4e44]:
+            - generic [ref=f4e45]:
+              - paragraph [ref=f4e46]: RE:MAKE AI / STUDIO
+              - heading "AI Workspace" [level=1] [ref=f4e47]
+              - paragraph [ref=f4e48]: Mulai dengan memotret atau memilih foto barang yang ingin kamu gunakan.
+            - generic [ref=f4e49]: 0/3 foto
+          - navigation "Tahapan workspace" [ref=f4e50]:
+            - button "Langkah 1 Unggah bahan" [ref=f4e51]:
+              - generic [ref=f4e57]:
+                - generic [ref=f4e58]: Langkah 1
+                - generic [ref=f4e59]: Unggah bahan
+            - button "Langkah 2 Periksa material" [ref=f4e61]:
+              - generic [ref=f4e70]:
+                - generic [ref=f4e71]: Langkah 2
+                - generic [ref=f4e72]: Periksa material
+            - button "Langkah 3 Atur preferensi" [ref=f4e74]:
+              - generic [ref=f4e77]:
+                - generic [ref=f4e78]: Langkah 3
+                - generic [ref=f4e79]: Atur preferensi
+            - button "Langkah 4 Pilih ide" [ref=f4e81]:
+              - generic [ref=f4e85]:
+                - generic [ref=f4e86]: Langkah 4
+                - generic [ref=f4e87]: Pilih ide
+          - generic [ref=f4e88]:
+            - generic [ref=f4e89]:
+              - generic [ref=f4e90]: Unggah bahan
+              - generic [ref=f4e92]:
+                - generic [ref=f4e93]:
+                  - button "Buka kamera" [ref=f4e94]
+                  - button "Pilih dari galeri" [ref=f4e95]
+                  - button "Choose File" [ref=f4e96]
+                - generic [ref=f4e97]:
+                  - paragraph [ref=f4e102]:
+                    - text: Tarik foto ke sini, atau
+                    - button "telusuri file" [ref=f4e103]
+                  - generic [ref=f4e104]: Hingga 3 foto · JPG, PNG, WebP · maks. 5 MB per foto
+                - generic [ref=f4e105]:
+                  - paragraph [ref=f4e106]: Hingga 3 foto · JPG, PNG, WebP · maks. 5 MB per foto
+                  - button "Analisis material" [disabled]
+            - complementary [ref=f4e107]:
+              - generic [ref=f4e108]: MULAI DARI YANG ADA
+              - generic [ref=f4e123]: RE:MAKE / 01
+              - generic [ref=f4e124]:
+                - paragraph [ref=f4e125]: Satu foto. Banyak kemungkinan.
+                - text: Botol · Kardus · Kain
+              - generic [ref=f4e126]:
+                - generic [ref=f4e127]: 01 KENALI
+                - generic [ref=f4e128]: 02 RANCANG
+                - generic [ref=f4e129]: 03 BUAT
+  - region "Notifications alt+T"
+  - generic [ref=f4e132]:
+    - generic [ref=f4e133]: Drag to move the badge to another corner. To move it with a keyboard, open Preferences and choose Position.
+    - button "Open Next.js Dev Tools" [ref=f4e136]
+  - alert [ref=f4e140]

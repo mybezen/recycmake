@@ -1,0 +1,94 @@
+- generic [ref=f1e1]:
+  - banner [ref=f1e2]:
+    - link "RE:MAKE recycle mark RE:MAKE AI" [ref=f1e3] [cursor=pointer]:
+      - /url: /
+      - img "RE:MAKE recycle mark" [ref=f1e5]
+      - generic [ref=f1e7]: RE:MAKE AI
+    - navigation "Main navigation" [ref=f1e8]:
+      - link "Dari barang bekas jadi karya baru" [ref=f1e9] [cursor=pointer]:
+        - /url: "#how-it-works"
+      - link "Ide dari bahan sehari-hari" [ref=f1e10] [cursor=pointer]:
+        - /url: "#ideas"
+    - generic [ref=f1e11]:
+      - combobox "Bahasa" [ref=f1e12]:
+        - generic [ref=f1e13]: id
+        - img [aria-hidden]: ▼
+      - textbox [aria-hidden] [ref=f1e14]: id
+      - button "Mulai berkarya" [active] [ref=f1e15] [cursor=pointer]
+  - generic [ref=f1e16]:
+    - generic [ref=f1e17]:
+      - generic [ref=f1e18]:
+        - generic [ref=f1e19]: RE:MAKE AI UPCYCLE WITH INTENTION
+        - heading "Barang bekasmu punya cerita baru." [level=1] [ref=f1e21]
+        - paragraph [ref=f1e22]: Foto bahan yang ada. Temukan ide upcycling yang bisa kamu buat sendiri.
+        - generic [ref=f1e23]:
+          - button "Mulai berkarya" [ref=f1e24] [cursor=pointer]
+          - link "Lihat cara kerja" [ref=f1e25] [cursor=pointer]:
+            - /url: "#how-it-works"
+      - generic [aria-hidden] [ref=f1e28]:
+        - img [aria-hidden] [ref=f1e33]:
+          - generic [ref=f1e34]: REUSE • REIMAGINE • RECREATE • GIVE MATERIALS A SECOND LIFE •
+        - generic [ref=f1e36]: Beri bahanmu hidup kedua
+      - generic [ref=f1e41]:
+        - generic [ref=f1e42]: 01 — 03
+        - generic [ref=f1e43]: Dibuat untuk bahan yang sudah ada
+        - generic [ref=f1e44]: SCROLL TO EXPLORE
+    - generic [ref=f1e47]:
+      - generic [ref=f1e48]:
+        - generic [ref=f1e49]:
+          - paragraph [ref=f1e50]: A SMALLER FOOTPRINT, A BIGGER IMAGINATION
+          - heading "Dari barang bekas jadi karya baru" [level=2] [ref=f1e51]
+        - paragraph [ref=f1e52]: Satu alur sederhana untuk mengubah material sisa jadi barang yang berguna.
+      - generic [ref=f1e53]:
+        - generic [ref=f1e56]:
+          - generic [ref=f1e61]: "01"
+          - heading "Kenali bahan" [level=3] [ref=f1e62]
+          - paragraph [ref=f1e63]: Mulai dari foto bahan yang kamu punya.
+        - generic [ref=f1e66]:
+          - generic [ref=f1e71]: "02"
+          - heading "Temukan ide" [level=3] [ref=f1e72]
+          - paragraph [ref=f1e73]: Pilih proyek sesuai budget dan kemampuan.
+        - generic [ref=f1e76]:
+          - generic [ref=f1e81]: "03"
+          - heading "Buat dengan panduan" [level=3] [ref=f1e82]
+          - paragraph [ref=f1e83]: Ikuti langkah dan lihat perkiraan dampaknya.
+    - generic [ref=f1e84]:
+      - generic [ref=f1e85]:
+        - generic [ref=f1e86]:
+          - paragraph [ref=f1e87]: MULAI DARI SEKITARMU
+          - heading "Ide dari bahan sehari-hari" [level=2] [ref=f1e88]
+        - button "Mulai berkarya" [ref=f1e89] [cursor=pointer]
+      - generic [ref=f1e90]:
+        - generic [ref=f1e93]:
+          - generic [ref=f1e94]: "01"
+          - generic [ref=f1e100]:
+            - paragraph [ref=f1e101]: Dekorasi
+            - heading "Planter botol gantung" [level=3] [ref=f1e102]
+        - generic [ref=f1e108]:
+          - generic [ref=f1e109]: "02"
+          - generic [ref=f1e119]:
+            - paragraph [ref=f1e120]: Penyimpanan
+            - heading "Organizer meja" [level=3] [ref=f1e121]
+        - generic [ref=f1e127]:
+          - generic [ref=f1e128]: "03"
+          - generic [ref=f1e134]:
+            - paragraph [ref=f1e135]: Aksesori
+            - heading "Tas belanja perca" [level=3] [ref=f1e136]
+    - contentinfo [ref=f1e140]:
+      - generic [ref=f1e141]: RE:MAKE AI
+      - paragraph [ref=f1e143]: Waste less. Create more.
+      - generic [ref=f1e144]: © RE:MAKE AI
+  - paragraph [ref=f1e145]: Foto dan proyek disimpan lokal untuk demo ini. AI memakai Gemini dan Upstash dari .env.local.
+  - region "Notifications alt+T"
+  - generic [ref=f1e148]:
+    - generic [ref=f1e149]: Drag to move the badge to another corner. To move it with a keyboard, open Preferences and choose Position.
+    - generic [ref=f1e151]:
+      - button "Open Next.js Dev Tools" [ref=f1e152]
+      - status [ref=f1e156]:
+        - generic [ref=f1e159]:
+          - text: Compiling
+          - generic [ref=f1e160]:
+            - generic [ref=f1e161]: .
+            - generic [ref=f1e162]: .
+            - generic [ref=f1e163]: .
+  - alert [ref=f1e164]

@@ -1,0 +1,44 @@
+- generic [active] [ref=f12e1]:
+  - generic [ref=f12e2]:
+    - banner [ref=f12e3]:
+      - link "RE:MAKE recycle mark RE:MAKE AI" [ref=f12e4] [cursor=pointer]:
+        - /url: /
+        - img "RE:MAKE recycle mark" [ref=f12e6]
+        - generic [ref=f12e7]: RE:MAKE AI
+      - generic [ref=f12e8]:
+        - combobox "Bahasa" [ref=f12e9]:
+          - generic [ref=f12e10]: id
+          - img [aria-hidden]: ▼
+        - textbox [aria-hidden] [ref=f12e11]: id
+    - generic [ref=f12e12]:
+      - main [ref=f12e13]:
+        - generic [ref=f12e15]:
+          - generic [ref=f12e17]:
+            - paragraph [ref=f12e18]: RE:MAKE AI / COMMUNITY
+            - heading "Karya komunitas" [level=1] [ref=f12e19]
+            - paragraph [ref=f12e20]: Inspirasi dari barang yang diberi fungsi baru.
+          - generic [ref=f12e21]:
+            - textbox "Cari karya" [ref=f12e26]
+            - combobox "Kategori" [ref=f12e27]:
+              - generic [ref=f12e28]: Semua
+              - img [aria-hidden]: ▼
+            - textbox [aria-hidden] [ref=f12e29]: Semua
+            - combobox "Kesulitan" [ref=f12e30]:
+              - generic [ref=f12e31]: Semua
+              - img [aria-hidden]: ▼
+            - textbox [aria-hidden] [ref=f12e32]: Semua
+          - generic [ref=f12e67]:
+            - alert [ref=f12e68]: Community storage is temporarily unavailable. Check the Neon connection and database migration.
+            - button "Coba lagi" [ref=f12e69]
+      - navigation "Main navigation" [ref=f12e34]:
+        - link "AI Workspace" [ref=f12e35] [cursor=pointer]:
+          - /url: /workspace
+        - link "Proyek Saya" [ref=f12e40] [cursor=pointer]:
+          - /url: /projects
+        - link "Komunitas" [ref=f12e45] [cursor=pointer]:
+          - /url: /community
+  - region "Notifications alt+T"
+  - generic [ref=f12e56]:
+    - generic [ref=f12e57]: Drag to move the badge to another corner. To move it with a keyboard, open Preferences and choose Position.
+    - button "Open Next.js Dev Tools" [ref=f12e60]
+  - alert [ref=f12e64]

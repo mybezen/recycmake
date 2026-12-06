@@ -1,0 +1,32 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - banner [ref=f2e3]:
+      - link "RE:MAKE recycle mark RE:MAKE AI" [ref=f2e4] [cursor=pointer]:
+        - /url: /
+        - img "RE:MAKE recycle mark" [ref=f2e6]
+        - generic [ref=f2e7]: RE:MAKE AI
+      - generic [ref=f2e8]:
+        - combobox "Bahasa" [ref=f2e9]:
+          - generic [ref=f2e10]: id
+          - img [aria-hidden]: ▼
+        - textbox [aria-hidden] [ref=f2e11]: id
+    - generic [ref=f2e12]:
+      - main [ref=f2e13]:
+        - generic [ref=f2e15]:
+          - generic [ref=f2e17]:
+            - paragraph [ref=f2e18]: RE:MAKE AI / PROJECTS
+            - heading "Proyek Saya" [level=1] [ref=f2e19]
+          - generic [ref=f2e21]:
+            - paragraph [ref=f2e22]: Belum ada proyek. Simpan blueprint untuk memulai.
+            - button "AI Workspace" [ref=f2e23] [cursor=pointer]
+      - navigation "Main navigation" [ref=f2e24]:
+        - link "AI Workspace" [ref=f2e25] [cursor=pointer]:
+          - /url: /workspace
+        - link "Proyek Saya" [ref=f2e30] [cursor=pointer]:
+          - /url: /projects
+        - link "Komunitas" [ref=f2e35] [cursor=pointer]:
+          - /url: /community
+  - region "Notifications alt+T"
+  - generic [ref=f2e46]:
+    - generic [ref=f2e47]: Drag to move the badge to another corner. To move it with a keyboard, open Preferences and choose Position.
+    - button "Open Next.js Dev Tools" [ref=f2e50]

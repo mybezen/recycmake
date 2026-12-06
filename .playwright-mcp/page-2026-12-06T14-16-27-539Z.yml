@@ -1,0 +1,42 @@
+- generic [active] [ref=f16e1]:
+  - generic [ref=f16e2]:
+    - banner [ref=f16e3]:
+      - link "RE:MAKE recycle mark RE:MAKE AI" [ref=f16e4] [cursor=pointer]:
+        - /url: /
+        - img "RE:MAKE recycle mark" [ref=f16e6]
+        - generic [ref=f16e7]: RE:MAKE AI
+      - generic [ref=f16e8]:
+        - combobox "Bahasa" [ref=f16e9]:
+          - generic [ref=f16e10]: id
+          - img [aria-hidden]: ▼
+        - textbox [aria-hidden] [ref=f16e11]: id
+    - generic [ref=f16e12]:
+      - main [ref=f16e13]:
+        - generic [ref=f16e15]:
+          - generic [ref=f16e17]:
+            - paragraph [ref=f16e18]: RE:MAKE AI / COMMUNITY
+            - heading "Karya komunitas" [level=1] [ref=f16e19]
+            - paragraph [ref=f16e20]: Inspirasi dari barang yang diberi fungsi baru.
+          - generic [ref=f16e21]:
+            - textbox "Cari karya" [ref=f16e26]
+            - combobox "Kategori" [ref=f16e27]:
+              - generic [ref=f16e28]: Semua
+              - img [aria-hidden]: ▼
+            - textbox [aria-hidden] [ref=f16e29]: Semua
+            - combobox "Kesulitan" [ref=f16e30]:
+              - generic [ref=f16e31]: Semua
+              - img [aria-hidden]: ▼
+            - textbox [aria-hidden] [ref=f16e32]: Semua
+          - status [ref=f16e33]: Memuat karya…
+      - navigation "Main navigation" [ref=f16e34]:
+        - link "AI Workspace" [ref=f16e35] [cursor=pointer]:
+          - /url: /workspace
+        - link "Proyek Saya" [ref=f16e40] [cursor=pointer]:
+          - /url: /projects
+        - link "Komunitas" [ref=f16e45] [cursor=pointer]:
+          - /url: /community
+  - region "Notifications alt+T"
+  - generic [ref=f16e56]:
+    - generic [ref=f16e57]: Drag to move the badge to another corner. To move it with a keyboard, open Preferences and choose Position.
+    - button "Open Next.js Dev Tools" [ref=f16e60]
+  - alert [ref=f16e64]
