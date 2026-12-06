@@ -95,42 +95,48 @@ export async function POST(request: Request) {
       token: process.env.UPSTASH_REDIS_REST_TOKEN!,
     });
     const index = await redis.incr(`remake:blueprint:account:${model}`);
-    const account = accounts.data[(index - 1) % accounts.data.length];
     const response = await fetch(
-      `https://api.cloudflare.com/client/v4/accounts/${account.accountId}/ai/run/${model}`,
-      {
-        method: "POST",
-        headers: {
-          Authorization: `Bearer ${account.apiToken}`,
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({
-          prompt,
-          ...(complex ? { num_steps: 25 } : { steps: 4 }),
-        }),
-        signal: AbortSignal.timeout(120_000),
-      },
+      `https://api.cloudflare.com/client/v4/accounts/${accounts.data[(index - 1) % accounts.data.length].accountId}/ai/run/${model}`,
+      cloudflareRequest(
+        accounts.data[(index - 1) % accounts.data.length],
+        model,
+        prompt,
+        complex,
+      ),
     );
-    if (!response.ok) {
+    let modelResponse = response;
+    for (
+      let offset = 1;
+      modelResponse.status === 429 && offset < accounts.data.length;
+      offset++
+    ) {
+      const account =
+        accounts.data[(index - 1 + offset) % accounts.data.length];
+      modelResponse = await fetch(
+        `https://api.cloudflare.com/client/v4/accounts/${account.accountId}/ai/run/${model}`,
+        cloudflareRequest(account, model, prompt, complex),
+      );
+    }
+    if (!modelResponse.ok) {
       return NextResponse.json(
         {
           success: false,
           error: {
-            code: response.status === 429 ? "RATE_LIMITED" : "AI_FAILED",
+            code: modelResponse.status === 429 ? "RATE_LIMITED" : "AI_FAILED",
           },
         },
-        { status: response.status === 429 ? 429 : 502 },
+        { status: modelResponse.status === 429 ? 429 : 502 },
       );
     }
 
-    const resultType = response.headers.get("content-type") ?? "";
+    const resultType = modelResponse.headers.get("content-type") ?? "";
     let imageData: Buffer;
     let contentType: string;
     if (resultType.startsWith("image/")) {
       contentType = resultType.split(";")[0];
-      imageData = Buffer.from(await response.arrayBuffer());
+      imageData = Buffer.from(await modelResponse.arrayBuffer());
     } else {
-      const output = (await response.json()) as {
+      const output = (await modelResponse.json()) as {
         result?: { image?: string };
       };
       if (!output.result?.image) throw new Error("AI_IMAGE_MISSING");
@@ -171,4 +177,24 @@ function parseCloudflareAccounts() {
   } catch {
     return null;
   }
+}
+
+function cloudflareRequest(
+  account: { accountId: string; apiToken: string },
+  model: string,
+  prompt: string,
+  complex: boolean,
+): RequestInit {
+  return {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${account.apiToken}`,
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({
+      prompt,
+      ...(complex ? { num_steps: 25 } : { steps: 4 }),
+    }),
+    signal: AbortSignal.timeout(120_000),
+  };
 }

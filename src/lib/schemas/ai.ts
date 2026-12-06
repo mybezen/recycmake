@@ -100,7 +100,9 @@ export const blueprintImageRequestSchema = z.object({
 
 export const blueprintImageApiResponseSchema = z.object({
   success: z.literal(true),
-  data: z.object({ imageUrl: z.string().url() }),
+  data: z.object({
+    imageUrl: z.union([z.string().url(), z.string().regex(/^\/(?!\/)/)]),
+  }),
 });
 
 export type GeneratedIdeas = z.infer<typeof generatedIdeasSchema>;
