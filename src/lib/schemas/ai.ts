@@ -86,6 +86,23 @@ export const generatedIdeasSchema = z.object({
     .max(5),
 });
 
+export const blueprintImageRequestSchema = z.object({
+  language: z.enum(["id", "en"]),
+  title: z.string().trim().min(2).max(100),
+  description: z.string().trim().min(8).max(500),
+  category: z.string().trim().min(2).max(60),
+  difficulty: z.enum(["Mudah", "Sedang", "Sulit"]),
+  dimensions: z.string().trim().max(120),
+  materials: z.array(z.string().trim().min(1).max(150)).min(1).max(20),
+  tools: z.array(z.string().trim().min(1).max(100)).max(20),
+  steps: z.array(z.string().trim().min(1).max(500)).min(3).max(20),
+});
+
+export const blueprintImageApiResponseSchema = z.object({
+  success: z.literal(true),
+  data: z.object({ imageUrl: z.string().url() }),
+});
+
 export type GeneratedIdeas = z.infer<typeof generatedIdeasSchema>;
 export const analysisApiResponseSchema = z.object({
   success: z.literal(true),

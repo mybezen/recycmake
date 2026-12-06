@@ -91,6 +91,13 @@ export const copy = {
     cameraError:
       "Kamera tidak tersedia. Izinkan akses kamera atau pilih foto dari galeri.",
     blueprint: "Blueprint proyek",
+    blueprintImage: "Visual blueprint dari AI",
+    blueprintImageCreate: "Buat ilustrasi blueprint",
+    blueprintImageAgain: "Buat ulang ilustrasi",
+    blueprintImageLoading: "AI sedang menggambar blueprint…",
+    blueprintImageFailed:
+      "Panduan proyek sudah dibuat, tetapi ilustrasi AI gagal. Coba buat gambarnya lagi.",
+    creatingBlueprint: "Menyusun blueprint…",
     materials: "Bahan",
     tools: "Alat",
     steps: "Langkah membuat",
@@ -190,6 +197,13 @@ export const copy = {
     cameraError:
       "Camera unavailable. Allow camera access or choose photos from your gallery.",
     blueprint: "Project blueprint",
+    blueprintImage: "AI blueprint visual",
+    blueprintImageCreate: "Generate blueprint illustration",
+    blueprintImageAgain: "Regenerate illustration",
+    blueprintImageLoading: "AI is drawing your blueprint…",
+    blueprintImageFailed:
+      "Your project guide is ready, but the AI illustration failed. Try generating it again.",
+    creatingBlueprint: "Creating blueprint…",
     materials: "Materials",
     tools: "Tools",
     steps: "Steps",

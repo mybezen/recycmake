@@ -9,8 +9,14 @@ import { useReMake } from "@/components/providers/re-make-provider";
 import { copy } from "@/lib/content";
 
 export default function BlueprintPage() {
-  const { language, blueprint, setBlueprint, saveProject, notify } =
-    useReMake();
+  const {
+    language,
+    blueprint,
+    setBlueprint,
+    saveProject,
+    notify,
+    generateBlueprintImage,
+  } = useReMake();
   const t = copy[language];
   if (!blueprint)
     return (
@@ -42,6 +48,7 @@ export default function BlueprintPage() {
       draft={blueprint}
       onChange={setBlueprint}
       onSave={saveProject}
+      onGenerateImage={() => void generateBlueprintImage()}
       onExport={() => {
         notify(t.toastPdf);
         window.setTimeout(() => window.print(), 250);

@@ -40,7 +40,7 @@ type WorkspaceProps = {
   language: Language;
   photos: PhotoAsset[];
   onPhotosChange: (photos: PhotoAsset[]) => void;
-  onChooseIdea: (idea: Idea) => void;
+  onChooseIdea: (idea: Idea) => Promise<void>;
   notify: (message: string) => void;
 };
 
@@ -66,6 +66,7 @@ export function WorkspaceFlow({
   const [difficulty, setDifficulty] = useState("Mudah");
   const [experience, setExperience] = useState("Pemula");
   const [ideas, setIdeas] = useState<Idea[]>([]);
+  const [choosingIdeaId, setChoosingIdeaId] = useState<string | null>(null);
 
   const addFiles = async (files: FileList | File[]) => {
     const incoming = Array.from(files);
@@ -190,6 +191,14 @@ export function WorkspaceFlow({
         material.id === id ? { ...material, ...patch } : material,
       ),
     );
+  const chooseIdea = async (idea: Idea) => {
+    setChoosingIdeaId(idea.id);
+    try {
+      await onChooseIdea(idea);
+    } finally {
+      setChoosingIdeaId(null);
+    }
+  };
   const triggerCamera = () => setCameraOpen(true);
 
   return (
@@ -693,9 +702,17 @@ export function WorkspaceFlow({
                       </p>
                       <Button
                         className="w-full"
-                        onClick={() => onChooseIdea(idea)}
+                        onClick={() => void chooseIdea(idea)}
+                        disabled={choosingIdeaId !== null}
                       >
-                        {t.chooseIdea}
+                        {choosingIdeaId === idea.id ? (
+                          <LoaderCircle className="spin" />
+                        ) : (
+                          <Sparkles />
+                        )}
+                        {choosingIdeaId === idea.id
+                          ? t.creatingBlueprint
+                          : t.chooseIdea}
                         <ChevronRight />
                       </Button>
                     </CardContent>

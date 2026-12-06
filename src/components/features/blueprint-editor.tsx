@@ -18,11 +18,14 @@ import {
   verticalListSortingStrategy,
 } from "@dnd-kit/sortable";
 import { CSS } from "@dnd-kit/utilities";
+import Image from "next/image";
 import {
   ArrowDown,
   ArrowUp,
   Download,
   GripVertical,
+  ImagePlus,
+  LoaderCircle,
   Plus,
   Save,
   Trash2,
@@ -38,6 +41,7 @@ import { copy } from "@/lib/content";
 export type BlueprintDraft = {
   language: Language;
   title: string;
+  description: string;
   category: string;
   difficulty: Idea["difficulty"];
   minutes: number;
@@ -53,13 +57,20 @@ export type BlueprintDraft = {
   co2: number;
   co2Assumptions: string;
   completed: boolean[];
+  imageUrl?: string;
+  imageLoading?: boolean;
 };
 
-export function makeBlueprint(idea: Idea, language: Language): BlueprintDraft {
+export function makeBlueprint(
+  idea: Idea,
+  language: Language,
+  imageUrl?: string,
+): BlueprintDraft {
   const outputLanguage = idea.outputLanguage ?? language;
   return {
     language: outputLanguage,
     title: idea.title[outputLanguage],
+    description: idea.description[outputLanguage],
     category: idea.category,
     difficulty: idea.difficulty,
     minutes: idea.minutes,
@@ -75,6 +86,7 @@ export function makeBlueprint(idea: Idea, language: Language): BlueprintDraft {
     co2: idea.co2,
     co2Assumptions: idea.co2Assumptions ?? "",
     completed: idea.steps[outputLanguage].map(() => false),
+    imageUrl,
   };
 }
 
@@ -84,6 +96,7 @@ type BlueprintEditorProps = {
   onChange: (draft: BlueprintDraft) => void;
   onSave: () => void;
   onExport: () => void;
+  onGenerateImage: () => void;
 };
 
 export function BlueprintEditor({
@@ -92,6 +105,7 @@ export function BlueprintEditor({
   onChange,
   onSave,
   onExport,
+  onGenerateImage,
 }: BlueprintEditorProps) {
   const t = copy[language];
   const [edit, setEdit] = useState(false);
@@ -281,6 +295,55 @@ export function BlueprintEditor({
               : "Edit blueprint"}
         </Button>
       </div>
+      <Card className="blueprint-image-card">
+        <div className="blueprint-image-stage">
+          {draft.imageUrl ? (
+            <Image
+              src={draft.imageUrl}
+              alt={`${t.blueprintImage}: ${draft.title}`}
+              fill
+              unoptimized
+              sizes="(max-width: 700px) 100vw, 900px"
+              className="blueprint-ai-image"
+            />
+          ) : (
+            <div
+              className="blueprint-image-empty"
+              role={draft.imageLoading ? "status" : undefined}
+            >
+              {draft.imageLoading ? (
+                <LoaderCircle className="spin" aria-hidden="true" />
+              ) : (
+                <ImagePlus aria-hidden="true" />
+              )}
+              <span>
+                {draft.imageLoading
+                  ? t.blueprintImageLoading
+                  : t.blueprintImage}
+              </span>
+            </div>
+          )}
+        </div>
+        <CardContent className="blueprint-image-actions">
+          <p>{t.blueprintImage}</p>
+          <Button
+            variant="outline"
+            onClick={onGenerateImage}
+            disabled={draft.imageLoading}
+          >
+            {draft.imageLoading ? (
+              <LoaderCircle className="spin" />
+            ) : (
+              <ImagePlus />
+            )}
+            {draft.imageLoading
+              ? t.blueprintImageLoading
+              : draft.imageUrl
+                ? t.blueprintImageAgain
+                : t.blueprintImageCreate}
+          </Button>
+        </CardContent>
+      </Card>
       <Card className="blueprint-title-card">
         <CardContent className="blueprint-title-content">
           <div>
@@ -298,6 +361,7 @@ export function BlueprintEditor({
             ) : (
               <h2>{draft.title}</h2>
             )}
+            <p className="blueprint-description">{draft.description}</p>
             <p className="blueprint-dimensions">
               <b>{t.dimensions}:</b>{" "}
               {edit ? (

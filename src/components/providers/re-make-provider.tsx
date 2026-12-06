@@ -21,6 +21,7 @@ import type { Idea, Language } from "@/lib/content";
 import { copy } from "@/lib/content";
 import type { PhotoAsset } from "@/components/features/workspace-flow";
 import type { CommunitySubmission } from "@/components/features/projects-hub";
+import { blueprintImageApiResponseSchema } from "@/lib/schemas/ai";
 
 type ReMakeContextValue = {
   language: Language;
@@ -31,7 +32,8 @@ type ReMakeContextValue = {
   setProject: (project: Project | null) => void;
   photos: PhotoAsset[];
   setPhotos: (photos: PhotoAsset[]) => void;
-  chooseIdea: (idea: Idea) => void;
+  chooseIdea: (idea: Idea) => Promise<void>;
+  generateBlueprintImage: () => Promise<void>;
   saveProject: () => void;
   shareProject: (
     project: Project,
@@ -64,7 +66,9 @@ export function ReMakeProvider({ children }: { children: ReactNode }) {
             blueprint?: BlueprintDraft | null;
             project?: Project | null;
           };
-          setBlueprint(data.blueprint ?? null);
+          setBlueprint(
+            data.blueprint ? { ...data.blueprint, imageLoading: false } : null,
+          );
           setProject(data.project ?? null);
         }
       } catch {
@@ -104,9 +108,36 @@ export function ReMakeProvider({ children }: { children: ReactNode }) {
       setProject,
       photos,
       setPhotos,
-      chooseIdea: (idea) => {
-        setBlueprint(makeBlueprint(idea, language));
+      chooseIdea: async (idea) => {
+        const draft = { ...makeBlueprint(idea, language), imageLoading: true };
+        setBlueprint(draft);
         router.push("/blueprint");
+        try {
+          const imageUrl = await requestBlueprintImage(draft, language);
+          setBlueprint((current) =>
+            current ? { ...current, imageUrl, imageLoading: false } : current,
+          );
+        } catch {
+          setBlueprint((current) =>
+            current ? { ...current, imageLoading: false } : current,
+          );
+          toast.error(copy[language].blueprintImageFailed);
+        }
+      },
+      generateBlueprintImage: async () => {
+        if (!blueprint || blueprint.imageLoading) return;
+        setBlueprint({ ...blueprint, imageLoading: true });
+        try {
+          const imageUrl = await requestBlueprintImage(blueprint, language);
+          setBlueprint((current) =>
+            current ? { ...current, imageUrl, imageLoading: false } : current,
+          );
+        } catch {
+          setBlueprint((current) =>
+            current ? { ...current, imageLoading: false } : current,
+          );
+          toast.error(copy[language].blueprintImageFailed);
+        }
       },
       saveProject: () => {
         if (!blueprint) return;
@@ -154,6 +185,33 @@ export function ReMakeProvider({ children }: { children: ReactNode }) {
       <ReMakeContext.Provider value={value}>{children}</ReMakeContext.Provider>
     </MotionConfig>
   );
+}
+
+async function requestBlueprintImage(
+  blueprint: BlueprintDraft,
+  language: Language,
+) {
+  const response = await fetch("/api/v1/generations/blueprint-image", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      language,
+      title: blueprint.title,
+      description: blueprint.description,
+      category: blueprint.category,
+      difficulty: blueprint.difficulty,
+      dimensions: blueprint.dimensions,
+      materials: blueprint.materials,
+      tools: blueprint.tools,
+      steps: blueprint.steps,
+    }),
+    signal: AbortSignal.timeout(90_000),
+  });
+  const payload: unknown = await response.json().catch(() => null);
+  const result = blueprintImageApiResponseSchema.safeParse(payload);
+  if (!response.ok || !result.success)
+    throw new Error("BLUEPRINT_IMAGE_FAILED");
+  return result.data.data.imageUrl;
 }
 
 export function useReMake() {
