@@ -922,6 +922,19 @@ svg {
   font-size: 12px;
   font-weight: 600;
 }
+.preference-help {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 0;
+  color: var(--muted-foreground);
+  font-size: 11px;
+  line-height: 1.5;
+}
+.preference-help svg {
+  width: 15px;
+  color: var(--fern);
+}
 .range-labels {
   display: flex;
   justify-content: space-between;
@@ -1259,22 +1272,41 @@ svg {
   font-size: 48px;
   font-weight: 600;
 }
-.community-art img { object-fit: cover; }
-.community-share-form { display: grid; gap: 1rem; }
+.community-art img {
+  object-fit: cover;
+}
+.community-share-form {
+  display: grid;
+  gap: 1rem;
+}
 .community-image-input {
   position: relative;
   display: flex;
   align-items: center;
-  gap: .75rem;
-  padding: .85rem;
+  gap: 0.75rem;
+  padding: 0.85rem;
   border: 1px dashed var(--border);
   border-radius: var(--radius);
   color: var(--muted-foreground);
   cursor: pointer;
 }
-.community-image-input input[type="file"] { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
-.community-form-error { color: var(--destructive); }
-.community-error [data-slot="card-content"] { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.community-image-input input[type="file"] {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+.community-form-error {
+  color: var(--destructive);
+}
+.community-error [data-slot="card-content"] {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
 .community-card:nth-child(3n + 2) .community-art {
   background: #e9e7e1;
   color: var(--muted-foreground);
@@ -2145,6 +2177,9 @@ svg {
     aspect-ratio: 1.15;
     border-radius: 0 0 15px 15px;
   }
+  .hero-arrow-model {
+    transform: translateY(-10%);
+  }
   .hero-note {
     bottom: 12px;
     left: 12px;
@@ -2230,7 +2265,9 @@ svg {
 }
 .app-sidebar[data-collapsed="true"] .sidebar-kicker,
 .app-sidebar[data-collapsed="true"] .sidebar-note,
-.app-sidebar[data-collapsed="true"] .app-nav-link > span:not(.nav-active-marker) {
+.app-sidebar[data-collapsed="true"]
+  .app-nav-link
+  > span:not(.nav-active-marker) {
   display: none;
 }
 .app-sidebar[data-collapsed="true"] .app-nav-link {

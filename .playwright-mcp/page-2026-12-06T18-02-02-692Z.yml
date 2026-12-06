@@ -1,0 +1,89 @@
+- generic [ref=f16e1]:
+  - generic [ref=f16e2]:
+    - banner [ref=f16e3]:
+      - link "RE:MAKE AI" [ref=f16e4] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f16e6]:
+        - combobox "Bahasa" [ref=f16e7]:
+          - generic [ref=f16e8]: id
+          - img [aria-hidden]: ▼
+        - textbox [aria-hidden] [ref=f16e9]: id
+    - generic [ref=f16e10]:
+      - complementary [ref=f16e11]:
+        - generic [ref=f16e12]:
+          - generic [ref=f16e13]: YOUR WORKSHOP
+          - button "Ciutkan sidebar" [expanded] [ref=f16e14]
+        - link "AI Workspace" [ref=f16e15] [cursor=pointer]:
+          - /url: /workspace
+        - link "Proyek Saya" [ref=f16e20] [cursor=pointer]:
+          - /url: /projects
+        - link "Komunitas" [ref=f16e25] [cursor=pointer]:
+          - /url: /community
+        - paragraph [ref=f16e38]: Setiap material punya kemungkinan baru.
+      - main [ref=f16e39]:
+        - generic [ref=f16e41]:
+          - generic [ref=f16e42]:
+            - generic [ref=f16e43]:
+              - paragraph [ref=f16e44]: RE:MAKE AI / STUDIO
+              - heading "AI Workspace" [level=1] [ref=f16e45]
+              - paragraph [ref=f16e46]: Mulai dengan memotret atau memilih foto barang yang ingin kamu gunakan.
+            - generic [ref=f16e47]: 1/3 foto
+          - navigation "Tahapan workspace" [ref=f16e48]:
+            - button "Langkah 1 Unggah bahan" [ref=f16e49]:
+              - generic [ref=f16e55]:
+                - generic [ref=f16e56]: Langkah 1
+                - generic [ref=f16e57]: Unggah bahan
+            - button "Langkah 2 Periksa material" [ref=f16e59]:
+              - generic [ref=f16e68]:
+                - generic [ref=f16e69]: Langkah 2
+                - generic [ref=f16e70]: Periksa material
+            - button "Langkah 3 Atur preferensi" [ref=f16e72]:
+              - generic [ref=f16e75]:
+                - generic [ref=f16e76]: Langkah 3
+                - generic [ref=f16e77]: Atur preferensi
+            - button "Langkah 4 Pilih ide" [ref=f16e79]:
+              - generic [ref=f16e83]:
+                - generic [ref=f16e84]: Langkah 4
+                - generic [ref=f16e85]: Pilih ide
+          - generic [ref=f16e86]:
+            - generic [ref=f16e87]:
+              - generic [ref=f16e88]: Unggah bahan
+              - generic [ref=f16e90]:
+                - generic [ref=f16e91]:
+                  - button "Buka kamera" [ref=f16e92]
+                  - button "Pilih dari galeri" [ref=f16e93]
+                  - button "Choose File" [ref=f16e94]
+                - generic [ref=f16e95]:
+                  - paragraph [ref=f16e100]:
+                    - text: Tarik foto ke sini, atau
+                    - button "telusuri file" [active] [ref=f16e101]
+                  - generic [ref=f16e102]: Hingga 3 foto · JPG, PNG, WebP · maks. 5 MB per foto
+                - figure [ref=f16e148]:
+                  - img "Foto bahan 1" [ref=f16e149]
+                  - button "Hapus 1" [ref=f16e150]
+                - generic [ref=f16e103]:
+                  - paragraph [ref=f16e104]: Hingga 3 foto · JPG, PNG, WebP · maks. 5 MB per foto
+                  - button "Analisis material" [ref=f16e151]
+            - complementary [ref=f16e105]:
+              - generic [ref=f16e106]: MULAI DARI YANG ADA
+              - generic [ref=f16e121]: RE:MAKE / 01
+              - generic [ref=f16e122]:
+                - paragraph [ref=f16e123]: Satu foto. Banyak kemungkinan.
+                - text: Botol · Kardus · Kain
+              - generic [ref=f16e124]:
+                - generic [ref=f16e125]: 01 KENALI
+                - generic [ref=f16e126]: 02 RANCANG
+                - generic [ref=f16e127]: 03 BUAT
+  - region "Notifications alt+T"
+  - generic [ref=f16e130]:
+    - generic [ref=f16e131]: Drag to move the badge to another corner. To move it with a keyboard, open Preferences and choose Position.
+    - generic [ref=f16e133]:
+      - button "Open Next.js Dev Tools" [ref=f16e134]
+      - status [ref=f16e138]:
+        - generic [ref=f16e141]:
+          - text: Compiling
+          - generic [ref=f16e142]:
+            - generic [ref=f16e143]: .
+            - generic [ref=f16e144]: .
+            - generic [ref=f16e145]: .
+  - alert [ref=f16e146]

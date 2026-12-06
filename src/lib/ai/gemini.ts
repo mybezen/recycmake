@@ -3,6 +3,26 @@ import "server-only";
 import { GoogleGenAI } from "@google/genai";
 import { z } from "zod";
 
+const geminiSchemaKeys = new Set([
+  "$id",
+  "$defs",
+  "$ref",
+  "$anchor",
+  "type",
+  "format",
+  "title",
+  "description",
+  "enum",
+  "items",
+  "prefixItems",
+  "anyOf",
+  "oneOf",
+  "properties",
+  "additionalProperties",
+  "required",
+  "propertyOrdering",
+]);
+
 export async function generateStructured<TSchema extends z.ZodType>(
   prompt: string,
   schema: TSchema,
@@ -28,7 +48,7 @@ export async function generateStructured<TSchema extends z.ZodType>(
         ],
         config: {
           responseMimeType: "application/json",
-          responseJsonSchema: z.toJSONSchema(schema),
+          responseJsonSchema: toGeminiJsonSchema(z.toJSONSchema(schema)),
         },
       });
       return schema.parse(JSON.parse(response.text ?? ""));
@@ -39,4 +59,30 @@ export async function generateStructured<TSchema extends z.ZodType>(
     }
   }
   throw lastError ?? new Error("AI_OUTPUT_INVALID");
+}
+
+function toGeminiJsonSchema(value: unknown): unknown {
+  if (Array.isArray(value)) return value.map(toGeminiJsonSchema);
+  if (!value || typeof value !== "object") return value;
+
+  return Object.fromEntries(
+    Object.entries(value).flatMap(([key, child]) => {
+      if (!geminiSchemaKeys.has(key)) return [];
+      if (key === "type" && child === "integer")
+        return [[key, "number"]];
+      if (key === "properties" || key === "$defs") {
+        return [
+          [
+            key,
+            Object.fromEntries(
+              Object.entries(child as Record<string, unknown>).map(
+                ([name, property]) => [name, toGeminiJsonSchema(property)],
+              ),
+            ),
+          ],
+        ];
+      }
+      return [[key, toGeminiJsonSchema(child)]];
+    }),
+  );
 }

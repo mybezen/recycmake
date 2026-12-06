@@ -61,7 +61,8 @@ export function WorkspaceFlow({
   const [loading, setLoading] = useState(false);
   const [materials, setMaterials] = useState<Material[]>([]);
   const [budget, setBudget] = useState(25000);
-  const [goal, setGoal] = useState<string>(t.goal);
+  const [goal, setGoal] = useState("");
+  const [goalMode, setGoalMode] = useState<"custom" | "recommend">("custom");
   const [difficulty, setDifficulty] = useState("Mudah");
   const [experience, setExperience] = useState("Pemula");
   const [ideas, setIdeas] = useState<Idea[]>([]);
@@ -131,7 +132,7 @@ export function WorkspaceFlow({
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           language,
-          goal,
+          goal: goalMode === "custom" ? goal.trim() : t.recommendInstruction,
           budget,
           difficulty,
           experience,
@@ -507,14 +508,46 @@ export function WorkspaceFlow({
                     <span>Rp100.000</span>
                   </div>
                 </div>
-                <div className="preference-field">
-                  <Label htmlFor="goal">{t.goal}</Label>
-                  <Input
-                    id="goal"
-                    value={goal}
-                    onChange={(event) => setGoal(event.target.value)}
-                  />
-                </div>
+                <fieldset className="preference-field">
+                  <legend>{t.goal}</legend>
+                  <div
+                    className="choice-row"
+                    role="group"
+                    aria-label={t.goalMode}
+                  >
+                    <Button
+                      type="button"
+                      variant={goalMode === "custom" ? "default" : "outline"}
+                      aria-pressed={goalMode === "custom"}
+                      onClick={() => setGoalMode("custom")}
+                    >
+                      {t.writeGoal}
+                    </Button>
+                    <Button
+                      type="button"
+                      variant={goalMode === "recommend" ? "default" : "outline"}
+                      aria-pressed={goalMode === "recommend"}
+                      onClick={() => setGoalMode("recommend")}
+                    >
+                      <Sparkles />
+                      {t.recommendGoal}
+                    </Button>
+                  </div>
+                  {goalMode === "custom" ? (
+                    <Input
+                      id="goal"
+                      aria-label={t.goal}
+                      placeholder={t.goalPlaceholder}
+                      value={goal}
+                      onChange={(event) => setGoal(event.target.value)}
+                    />
+                  ) : (
+                    <p className="preference-help">
+                      <Sparkles aria-hidden="true" />
+                      {t.recommendHelp}
+                    </p>
+                  )}
+                </fieldset>
                 <fieldset className="preference-field">
                   <legend>{t.difficulty}</legend>
                   <div className="choice-row">
@@ -573,10 +606,20 @@ export function WorkspaceFlow({
                 </Button>
                 <Button
                   onClick={() => void findIdeas()}
-                  disabled={loading || !goal.trim() || !experience}
+                  disabled={
+                    loading ||
+                    (goalMode === "custom" && !goal.trim()) ||
+                    !experience
+                  }
                 >
                   {loading ? <LoaderCircle className="spin" /> : <ScanSearch />}
-                  {loading ? t.generating : t.generate}
+                  {loading
+                    ? goalMode === "recommend"
+                      ? t.generatingRecommendation
+                      : t.generating
+                    : goalMode === "recommend"
+                      ? t.recommendAction
+                      : t.generate}
                   <ChevronRight />
                 </Button>
               </div>

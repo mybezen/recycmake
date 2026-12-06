@@ -70,6 +70,16 @@ export const copy = {
     continue: "Lanjut",
     budget: "Budget maksimal",
     goal: "Mau membuat apa?",
+    goalPlaceholder: "Contoh: pot tanaman dari botol plastik",
+    goalMode: "Cara memilih ide",
+    writeGoal: "Tulis sendiri",
+    recommendGoal: "Bantu pilih dengan AI",
+    recommendHelp:
+      "AI akan memilih ide berdasarkan bahan, budget, dan tingkat pengalamanmu.",
+    recommendAction: "Minta rekomendasi AI",
+    recommendInstruction:
+      "Pilihkan ide terbaik berdasarkan bahan yang tersedia",
+    generatingRecommendation: "Mencari rekomendasi…",
     difficulty: "Tingkat kesulitan",
     experience: "Pengalaman membuat",
     generate: "Cari ide yang cocok",
@@ -159,6 +169,16 @@ export const copy = {
     continue: "Continue",
     budget: "Maximum budget",
     goal: "What would you like to make?",
+    goalPlaceholder: "For example: a planter made from a plastic bottle",
+    goalMode: "How would you like to choose an idea?",
+    writeGoal: "I have an idea",
+    recommendGoal: "Ask AI to suggest",
+    recommendHelp:
+      "AI will suggest ideas based on your materials, budget, and experience.",
+    recommendAction: "Ask AI for recommendations",
+    recommendInstruction:
+      "Recommend the best idea based on the available materials",
+    generatingRecommendation: "Finding recommendations…",
     difficulty: "Difficulty",
     experience: "Making experience",
     generate: "Find matching ideas",
